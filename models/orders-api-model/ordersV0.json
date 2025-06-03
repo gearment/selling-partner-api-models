@@ -314,7 +314,7 @@
                           "PaymentMethodDetails": [
                             "Standard"
                           ],
-                          "IsReplacementOrder": false,
+                          "IsReplacementOrder": "false",
                           "MarketplaceId": "ATVPDKIKX0DER",
                           "ShipmentServiceLevelCategory": "Standard",
                           "OrderType": "StandardOrder",
@@ -367,7 +367,7 @@
                           "PaymentMethodDetails": [
                             "Standard"
                           ],
-                          "IsReplacementOrder": false,
+                          "IsReplacementOrder": "false",
                           "MarketplaceId": "ATVPDKIKX0DER",
                           "ShipmentServiceLevelCategory": "Standard",
                           "OrderType": "StandardOrder",
@@ -720,7 +720,7 @@
                       "PaymentMethodDetails": [
                         "Standard"
                       ],
-                      "IsReplacementOrder": false,
+                      "IsReplacementOrder": "false",
                       "MarketplaceId": "ATVPDKIKX0DER",
                       "ShipmentServiceLevelCategory": "Standard",
                       "OrderType": "StandardOrder",
@@ -784,7 +784,7 @@
                       "PaymentMethodDetails": [
                         "Invoice"
                       ],
-                      "IsReplacementOrder": false,
+                      "IsReplacementOrder": "false",
                       "MarketplaceId": "A1PA6795UKMFR9",
                       "ShipmentServiceLevelCategory": "Standard",
                       "OrderType": "StandardOrder",
@@ -3448,7 +3448,7 @@
           "description": "The order ID value for the order that is being replaced. Returned only if IsReplacementOrder = true."
         },
         "IsReplacementOrder": {
-          "type": "boolean",
+          "type": "string",
           "description": "When true, this is a replacement order."
         },
         "PromiseResponseDueDate": {
